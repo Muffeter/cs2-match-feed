@@ -1,5 +1,117 @@
 [
   {
+    "id": 662934,
+    "team1": {
+      "name": "100 Thieves"
+    },
+    "team2": {
+      "name": "Nemiga Gaming"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795932000000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662935,
+    "team1": {
+      "name": "Ninjas in Pyjamas"
+    },
+    "team2": {
+      "name": "MIBR"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795932000000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662936,
+    "team1": {
+      "name": "Natus Vincere"
+    },
+    "team2": {
+      "name": "Team Liquid"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795935600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662937,
+    "team1": {
+      "name": "The MongolZ"
+    },
+    "team2": {
+      "name": "FlyQuest"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795935600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662938,
+    "team1": {
+      "name": "Eternal Fire"
+    },
+    "team2": {
+      "name": "Lynn Vision Gaming"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795939200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662940,
+    "team1": {
+      "name": "G2 Esports"
+    },
+    "team2": {
+      "name": "The One"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795939200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662939,
+    "team1": {
+      "name": "Imperial Esports"
+    },
+    "team2": {
+      "name": "PVISION"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795948200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662941,
+    "team1": {
+      "name": "FUT Esports"
+    },
+    "team2": {
+      "name": "Astralis"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795948200000,
+    "stars": 3,
+    "live": false
+  },
+  {
     "id": 664058,
     "team1": {
       "name": "BIG Academy"
