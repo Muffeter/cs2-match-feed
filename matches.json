@@ -1,19 +1,5 @@
 [
   {
-    "id": 662940,
-    "team1": {
-      "name": "G2 Esports"
-    },
-    "team2": {
-      "name": "The One"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795939200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662939,
     "team1": {
       "name": "Imperial Esports"
