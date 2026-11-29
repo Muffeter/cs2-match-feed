@@ -1,19 +1,5 @@
 [
   {
-    "id": 662936,
-    "team1": {
-      "name": "Natus Vincere"
-    },
-    "team2": {
-      "name": "Team Liquid"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795936200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662937,
     "team1": {
       "name": "The MongolZ"
@@ -28,20 +14,6 @@
     "live": false
   },
   {
-    "id": 662938,
-    "team1": {
-      "name": "Eternal Fire"
-    },
-    "team2": {
-      "name": "Lynn Vision Gaming"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795939200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662940,
     "team1": {
       "name": "G2 Esports"
@@ -52,6 +24,20 @@
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
     "timeUtc": 1795939200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662938,
+    "team1": {
+      "name": "Eternal Fire"
+    },
+    "team2": {
+      "name": "Lynn Vision Gaming"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1795940100000,
     "stars": 3,
     "live": false
   },
