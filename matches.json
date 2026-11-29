@@ -1,33 +1,5 @@
 [
   {
-    "id": 662934,
-    "team1": {
-      "name": "100 Thieves"
-    },
-    "team2": {
-      "name": "Nemiga Gaming"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795932000000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 662935,
-    "team1": {
-      "name": "Ninjas in Pyjamas"
-    },
-    "team2": {
-      "name": "MIBR"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795932000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662936,
     "team1": {
       "name": "Natus Vincere"
