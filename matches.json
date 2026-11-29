@@ -1,19 +1,5 @@
 [
   {
-    "id": 662937,
-    "team1": {
-      "name": "The MongolZ"
-    },
-    "team2": {
-      "name": "FlyQuest"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795936200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662940,
     "team1": {
       "name": "G2 Esports"
