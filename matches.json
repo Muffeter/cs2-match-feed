@@ -14,20 +14,6 @@
     "live": false
   },
   {
-    "id": 662938,
-    "team1": {
-      "name": "Eternal Fire"
-    },
-    "team2": {
-      "name": "Lynn Vision Gaming"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1795940100000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662939,
     "team1": {
       "name": "Imperial Esports"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1795948200000,
+    "timeUtc": 1795946700000,
     "stars": 3,
     "live": false
   },
