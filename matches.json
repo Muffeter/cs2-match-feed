@@ -1,19 +1,5 @@
 [
   {
-    "id": 662943,
-    "team1": {
-      "name": "FlyQuest"
-    },
-    "team2": {
-      "name": "Eternal Fire"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796026200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662946,
     "team1": {
       "name": "Astralis"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796039100000,
+    "timeUtc": 1796039400000,
     "stars": 3,
     "live": false
   },
