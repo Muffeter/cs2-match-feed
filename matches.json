@@ -1,19 +1,5 @@
 [
   {
-    "id": 662945,
-    "team1": {
-      "name": "The One"
-    },
-    "team2": {
-      "name": "Nemiga Gaming"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796018400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662943,
     "team1": {
       "name": "FlyQuest"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796030100000,
+    "timeUtc": 1796029800000,
     "stars": 3,
     "live": false
   },
