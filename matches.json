@@ -1,19 +1,5 @@
 [
   {
-    "id": 662942,
-    "team1": {
-      "name": "Team Liquid"
-    },
-    "team2": {
-      "name": "MIBR"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796018400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662945,
     "team1": {
       "name": "The One"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796027400000,
+    "timeUtc": 1796026200000,
     "stars": 3,
     "live": false
   },
@@ -51,7 +37,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796027400000,
+    "timeUtc": 1796030100000,
     "stars": 3,
     "live": false
   },
