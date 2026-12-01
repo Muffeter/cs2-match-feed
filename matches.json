@@ -1,19 +1,5 @@
 [
   {
-    "id": 662949,
-    "team1": {
-      "name": "100 Thieves"
-    },
-    "team2": {
-      "name": "FlyQuest"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796113800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662950,
     "team1": {
       "name": "The MongolZ"
@@ -23,7 +9,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796124600000,
+    "timeUtc": 1796124000000,
     "stars": 3,
     "live": false
   },
