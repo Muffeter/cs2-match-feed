@@ -1,19 +1,5 @@
 [
   {
-    "id": 662981,
-    "team1": {
-      "name": "Legacy"
-    },
-    "team2": {
-      "name": "Natus Vincere"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796203500000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662980,
     "team1": {
       "name": "Team Vitality"
@@ -28,20 +14,6 @@
     "live": false
   },
   {
-    "id": 662982,
-    "team1": {
-      "name": "FURIA Esports"
-    },
-    "team2": {
-      "name": "Ninjas in Pyjamas"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796211000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662983,
     "team1": {
       "name": "Aurora Gaming"
@@ -51,7 +23,21 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796211000000,
+    "timeUtc": 1796211600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662982,
+    "team1": {
+      "name": "FURIA Esports"
+    },
+    "team2": {
+      "name": "Ninjas in Pyjamas"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796214600000,
     "stars": 3,
     "live": false
   },
