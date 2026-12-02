@@ -1,19 +1,5 @@
 [
   {
-    "id": 662977,
-    "team1": {
-      "name": "Team Falcons"
-    },
-    "team2": {
-      "name": "100 Thieves"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796184000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662978,
     "team1": {
       "name": "MOUZ"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796195700000,
+    "timeUtc": 1796196000000,
     "stars": 3,
     "live": false
   },
