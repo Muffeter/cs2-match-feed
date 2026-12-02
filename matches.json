@@ -1,19 +1,5 @@
 [
   {
-    "id": 662982,
-    "team1": {
-      "name": "FURIA Esports"
-    },
-    "team2": {
-      "name": "Ninjas in Pyjamas"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796216400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664058,
     "team1": {
       "name": "BIG Academy"
