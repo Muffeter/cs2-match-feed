@@ -1,33 +1,5 @@
 [
   {
-    "id": 662978,
-    "team1": {
-      "name": "MOUZ"
-    },
-    "team2": {
-      "name": "FUT Esports"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796195700000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 662979,
-    "team1": {
-      "name": "Team Spirit"
-    },
-    "team2": {
-      "name": "Astralis"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796196000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662980,
     "team1": {
       "name": "Team Vitality"
