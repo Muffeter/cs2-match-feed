@@ -1,25 +1,25 @@
 [
   {
-    "id": 662980,
-    "team1": {
-      "name": "Team Vitality"
-    },
-    "team2": {
-      "name": "G2 Esports"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796203800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662981,
     "team1": {
       "name": "Legacy"
     },
     "team2": {
       "name": "Natus Vincere"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796203500000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662980,
+    "team1": {
+      "name": "Team Vitality"
+    },
+    "team2": {
+      "name": "G2 Esports"
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
