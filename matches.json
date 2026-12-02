@@ -1,19 +1,5 @@
 [
   {
-    "id": 662976,
-    "team1": {
-      "name": "BetBoom Team"
-    },
-    "team2": {
-      "name": "Nemiga Gaming"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796184000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662977,
     "team1": {
       "name": "Team Falcons"
