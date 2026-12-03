@@ -1,19 +1,5 @@
 [
   {
-    "id": 662973,
-    "team1": {
-      "name": "BetBoom Team"
-    },
-    "team2": {
-      "name": "Legacy"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796282100000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662970,
     "team1": {
       "name": "Team Falcons"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796293800000,
+    "timeUtc": 1796294700000,
     "stars": 3,
     "live": false
   },
