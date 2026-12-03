@@ -1,19 +1,5 @@
 [
   {
-    "id": 662974,
-    "team1": {
-      "name": "Team Vitality"
-    },
-    "team2": {
-      "name": "Astralis"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796294700000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662971,
     "team1": {
       "name": "FURIA Esports"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796302800000,
+    "timeUtc": 1796304600000,
     "stars": 3,
     "live": false
   },
