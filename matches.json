@@ -1,15 +1,113 @@
 [
   {
-    "id": 662975,
+    "id": 662960,
     "team1": {
-      "name": "Aurora Gaming"
+      "name": "G2 Esports"
+    },
+    "team2": {
+      "name": "Legacy"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796356800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662962,
+    "team1": {
+      "name": "MOUZ"
+    },
+    "team2": {
+      "name": "Nemiga Gaming"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796356800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662961,
+    "team1": {
+      "name": "Natus Vincere"
+    },
+    "team2": {
+      "name": "Team Vitality"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796358600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662963,
+    "team1": {
+      "name": "Team Falcons"
     },
     "team2": {
       "name": "Ninjas in Pyjamas"
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796304600000,
+    "timeUtc": 1796365800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662964,
+    "team1": {
+      "name": "Astralis"
+    },
+    "team2": {
+      "name": "BetBoom Team"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796374800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662966,
+    "team1": {
+      "name": "FUT Esports"
+    },
+    "team2": {
+      "name": "Team Spirit"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796374800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662965,
+    "team1": {
+      "name": "Aurora Gaming"
+    },
+    "team2": {
+      "name": "100 Thieves"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796383800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662967,
+    "team1": {
+      "name": "FURIA Esports"
+    },
+    "team2": {
+      "name": "The One"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796383800000,
     "stars": 3,
     "live": false
   },
