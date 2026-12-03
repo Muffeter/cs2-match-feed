@@ -1,19 +1,5 @@
 [
   {
-    "id": 662972,
-    "team1": {
-      "name": "MOUZ"
-    },
-    "team2": {
-      "name": "100 Thieves"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796270400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662969,
     "team1": {
       "name": "FUT Esports"
