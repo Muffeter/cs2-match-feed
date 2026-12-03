@@ -1,19 +1,5 @@
 [
   {
-    "id": 662970,
-    "team1": {
-      "name": "Team Falcons"
-    },
-    "team2": {
-      "name": "The One"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796286600000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662974,
     "team1": {
       "name": "Team Vitality"
