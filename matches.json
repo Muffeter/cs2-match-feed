@@ -1,19 +1,5 @@
 [
   {
-    "id": 662968,
-    "team1": {
-      "name": "Team Spirit"
-    },
-    "team2": {
-      "name": "Nemiga Gaming"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796270400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662972,
     "team1": {
       "name": "MOUZ"
@@ -51,7 +37,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796279400000,
+    "timeUtc": 1796282100000,
     "stars": 3,
     "live": false
   },
