@@ -1,19 +1,5 @@
 [
   {
-    "id": 662964,
-    "team1": {
-      "name": "Astralis"
-    },
-    "team2": {
-      "name": "BetBoom Team"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796378400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662966,
     "team1": {
       "name": "FUT Esports"
