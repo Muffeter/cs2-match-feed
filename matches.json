@@ -1,19 +1,5 @@
 [
   {
-    "id": 662967,
-    "team1": {
-      "name": "FURIA Esports"
-    },
-    "team2": {
-      "name": "The One"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796394033000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664058,
     "team1": {
       "name": "BIG Academy"
