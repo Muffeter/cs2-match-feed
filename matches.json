@@ -14,16 +14,16 @@
     "live": false
   },
   {
-    "id": 662962,
+    "id": 662961,
     "team1": {
-      "name": "MOUZ"
+      "name": "Natus Vincere"
     },
     "team2": {
-      "name": "Nemiga Gaming"
+      "name": "Team Vitality"
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796356800000,
+    "timeUtc": 1796368200000,
     "stars": 3,
     "live": false
   },
@@ -37,21 +37,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796366700000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 662961,
-    "team1": {
-      "name": "Natus Vincere"
-    },
-    "team2": {
-      "name": "Team Vitality"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796367600000,
+    "timeUtc": 1796369400000,
     "stars": 3,
     "live": false
   },
