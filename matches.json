@@ -14,20 +14,6 @@
     "live": false
   },
   {
-    "id": 662963,
-    "team1": {
-      "name": "Team Falcons"
-    },
-    "team2": {
-      "name": "Ninjas in Pyjamas"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796370300000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662964,
     "team1": {
       "name": "Astralis"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796377500000,
+    "timeUtc": 1796378400000,
     "stars": 3,
     "live": false
   },
