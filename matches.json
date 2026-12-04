@@ -1,19 +1,5 @@
 [
   {
-    "id": 662966,
-    "team1": {
-      "name": "FUT Esports"
-    },
-    "team2": {
-      "name": "Team Spirit"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796382000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662965,
     "team1": {
       "name": "Aurora Gaming"
