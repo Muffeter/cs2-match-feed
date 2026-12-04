@@ -28,20 +28,6 @@
     "live": false
   },
   {
-    "id": 662961,
-    "team1": {
-      "name": "Natus Vincere"
-    },
-    "team2": {
-      "name": "Team Vitality"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796365800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662963,
     "team1": {
       "name": "Team Falcons"
@@ -51,7 +37,21 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796365800000,
+    "timeUtc": 1796366700000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 662961,
+    "team1": {
+      "name": "Natus Vincere"
+    },
+    "team2": {
+      "name": "Team Vitality"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796367600000,
     "stars": 3,
     "live": false
   },
