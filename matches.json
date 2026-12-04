@@ -1,19 +1,5 @@
 [
   {
-    "id": 662961,
-    "team1": {
-      "name": "Natus Vincere"
-    },
-    "team2": {
-      "name": "Team Vitality"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796368200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662964,
     "team1": {
       "name": "Astralis"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796379300000,
+    "timeUtc": 1796381400000,
     "stars": 3,
     "live": false
   },
