@@ -1,19 +1,5 @@
 [
   {
-    "id": 662965,
-    "team1": {
-      "name": "Aurora Gaming"
-    },
-    "team2": {
-      "name": "100 Thieves"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796389200000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662967,
     "team1": {
       "name": "FURIA Esports"
