@@ -1,19 +1,5 @@
 [
   {
-    "id": 662954,
-    "team1": {
-      "name": "Ninjas in Pyjamas"
-    },
-    "team2": {
-      "name": "Team Vitality"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796450400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662957,
     "team1": {
       "name": "Nemiga Gaming"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796459400000,
+    "timeUtc": 1796457600000,
     "stars": 3,
     "live": false
   },
