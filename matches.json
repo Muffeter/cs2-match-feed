@@ -14,16 +14,16 @@
     "live": false
   },
   {
-    "id": 662958,
+    "id": 662959,
     "team1": {
-      "name": "Natus Vincere"
+      "name": "Aurora Gaming"
     },
     "team2": {
-      "name": "BetBoom Team"
+      "name": "Team Falcons"
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796458800000,
+    "timeUtc": 1796467800000,
     "stars": 3,
     "live": false
   },
@@ -34,20 +34,6 @@
     },
     "team2": {
       "name": "Team Spirit"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796468400000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 662959,
-    "team1": {
-      "name": "Aurora Gaming"
-    },
-    "team2": {
-      "name": "Team Falcons"
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
