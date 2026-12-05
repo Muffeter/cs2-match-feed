@@ -1,19 +1,5 @@
 [
   {
-    "id": 662959,
-    "team1": {
-      "name": "Aurora Gaming"
-    },
-    "team2": {
-      "name": "Team Falcons"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796467800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664058,
     "team1": {
       "name": "BIG Academy"
