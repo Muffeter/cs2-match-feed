@@ -1,19 +1,5 @@
 [
   {
-    "id": 662951,
-    "team1": {
-      "name": "Ninjas in Pyjamas"
-    },
-    "team2": {
-      "name": "Legacy"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796536800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 662952,
     "team1": {
       "name": "Natus Vincere"
@@ -37,7 +23,7 @@
     },
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
-    "timeUtc": 1796551200000,
+    "timeUtc": 1796558400000,
     "stars": 3,
     "live": false
   },
