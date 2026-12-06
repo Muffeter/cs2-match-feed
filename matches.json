@@ -1,5 +1,47 @@
 [
   {
+    "id": 664301,
+    "team1": {
+      "name": "G2 Esports"
+    },
+    "team2": {
+      "name": "Ninjas in Pyjamas"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796893200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664302,
+    "team1": {
+      "name": "FUT Esports"
+    },
+    "team2": {
+      "name": "Natus Vincere"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796904000000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664303,
+    "team1": {
+      "name": "Team Vitality"
+    },
+    "team2": {
+      "name": "The One"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796979600000,
+    "stars": 3,
+    "live": false
+  },
+  {
     "id": 664058,
     "team1": {
       "name": "BIG Academy"
@@ -24,6 +66,20 @@
     "event": "DACH CS Masters Season 6",
     "format": "bo3",
     "timeUtc": 1796983200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664304,
+    "team1": {
+      "name": "FURIA Esports"
+    },
+    "team2": {
+      "name": "Team Spirit"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1796990400000,
     "stars": 3,
     "live": false
   }
