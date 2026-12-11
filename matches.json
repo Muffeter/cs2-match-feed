@@ -1,19 +1,5 @@
 [
   {
-    "id": 664303,
-    "team1": {
-      "name": "Team Vitality"
-    },
-    "team2": {
-      "name": "The One"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796979600000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664058,
     "team1": {
       "name": "BIG Academy"
