@@ -1,19 +1,5 @@
 [
   {
-    "id": 664061,
-    "team1": {
-      "name": "BLUEJAYS.de"
-    },
-    "team2": {
-      "name": "Entropy Gaming"
-    },
-    "event": "DACH CS Masters Season 6",
-    "format": "bo3",
-    "timeUtc": 1796997600000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664060,
     "team1": {
       "name": "BIG Academy"
