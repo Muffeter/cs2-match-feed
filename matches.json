@@ -1,19 +1,5 @@
 [
   {
-    "id": 664060,
-    "team1": {
-      "name": "BIG Academy"
-    },
-    "team2": {
-      "name": "Playing Ducks"
-    },
-    "event": "DACH CS Masters Season 6",
-    "format": "bo3",
-    "timeUtc": 1797012000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664299,
     "team1": {
       "name": "G2 Esports"
@@ -38,6 +24,20 @@
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
     "timeUtc": 1797076800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664062,
+    "team1": {
+      "name": "Playing Ducks"
+    },
+    "team2": {
+      "name": "Entropy Gaming"
+    },
+    "event": "DACH CS Masters Season 6",
+    "format": "bo3",
+    "timeUtc": 1797080400000,
     "stars": 3,
     "live": false
   }
