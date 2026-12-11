@@ -1,19 +1,5 @@
 [
   {
-    "id": 664304,
-    "team1": {
-      "name": "FURIA Esports"
-    },
-    "team2": {
-      "name": "Team Spirit"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1796990400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664061,
     "team1": {
       "name": "BLUEJAYS.de"
@@ -52,6 +38,20 @@
     "event": "PGL Major Singapore 2026",
     "format": "bo3",
     "timeUtc": 1797066000000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664300,
+    "team1": {
+      "name": "The One"
+    },
+    "team2": {
+      "name": "FURIA Esports"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1797076800000,
     "stars": 3,
     "live": false
   }
