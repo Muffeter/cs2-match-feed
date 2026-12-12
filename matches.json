@@ -1,15 +1,15 @@
 [
   {
-    "id": 664062,
+    "id": 664063,
     "team1": {
-      "name": "Playing Ducks"
+      "name": "BIG Academy"
     },
     "team2": {
       "name": "Entropy Gaming"
     },
     "event": "DACH CS Masters Season 6",
     "format": "bo3",
-    "timeUtc": 1797080400000,
+    "timeUtc": 1797098400000,
     "stars": 3,
     "live": false
   },
