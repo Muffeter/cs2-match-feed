@@ -1,19 +1,5 @@
 [
   {
-    "id": 664063,
-    "team1": {
-      "name": "BIG Academy"
-    },
-    "team2": {
-      "name": "Entropy Gaming"
-    },
-    "event": "DACH CS Masters Season 6",
-    "format": "bo3",
-    "timeUtc": 1797098400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664305,
     "team1": {
       "name": "G2 Esports"
