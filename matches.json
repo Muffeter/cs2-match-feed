@@ -1,19 +1,5 @@
 [
   {
-    "id": 664300,
-    "team1": {
-      "name": "The One"
-    },
-    "team2": {
-      "name": "FURIA Esports"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1797076800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664062,
     "team1": {
       "name": "Playing Ducks"
@@ -24,6 +10,34 @@
     "event": "DACH CS Masters Season 6",
     "format": "bo3",
     "timeUtc": 1797080400000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664305,
+    "team1": {
+      "name": "G2 Esports"
+    },
+    "team2": {
+      "name": "The One"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1797143400000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664298,
+    "team1": {
+      "name": "Natus Vincere"
+    },
+    "team2": {
+      "name": "FURIA Esports"
+    },
+    "event": "PGL Major Singapore 2026",
+    "format": "bo3",
+    "timeUtc": 1797156000000,
     "stars": 3,
     "live": false
   }
