@@ -1,19 +1,5 @@
 [
   {
-    "id": 664305,
-    "team1": {
-      "name": "G2 Esports"
-    },
-    "team2": {
-      "name": "The One"
-    },
-    "event": "PGL Major Singapore 2026",
-    "format": "bo3",
-    "timeUtc": 1797143400000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664298,
     "team1": {
       "name": "Natus Vincere"
