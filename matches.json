@@ -1,15 +1,113 @@
 [
   {
-    "id": 664298,
+    "id": 664928,
     "team1": {
-      "name": "Natus Vincere"
+      "name": "Magic Esports"
     },
     "team2": {
-      "name": "FURIA Esports"
+      "name": "INFINITE"
     },
-    "event": "PGL Major Singapore 2026",
+    "event": "ESL Challenger League Season 52",
     "format": "bo3",
-    "timeUtc": 1797158400000,
+    "timeUtc": 1796407200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664929,
+    "team1": {
+      "name": "PRIVATE"
+    },
+    "team2": {
+      "name": "Acend"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796407200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664930,
+    "team1": {
+      "name": "33"
+    },
+    "team2": {
+      "name": "Johnny Speeds"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796407200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664931,
+    "team1": {
+      "name": "Nice Try"
+    },
+    "team2": {
+      "name": "Inner Circle Academy"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796407200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664932,
+    "team1": {
+      "name": "Magic Esports"
+    },
+    "team2": {
+      "name": "PRIVATE"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796479200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664933,
+    "team1": {
+      "name": "Johnny Speeds"
+    },
+    "team2": {
+      "name": "Inner Circle Academy"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796479200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664934,
+    "team1": {
+      "name": "Magic Esports"
+    },
+    "team2": {
+      "name": "Inner Circle Academy"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796493600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664935,
+    "team1": {
+      "name": "PRIVATE"
+    },
+    "team2": {
+      "name": "Johnny Speeds"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796493600000,
     "stars": 3,
     "live": false
   }
