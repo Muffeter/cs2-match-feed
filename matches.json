@@ -1,113 +1,57 @@
 [
   {
-    "id": 664928,
+    "id": 664948,
     "team1": {
-      "name": "Magic Esports"
+      "name": "Team United States Female"
     },
     "team2": {
-      "name": "INFINITE"
+      "name": "Team Kyrgyzstan Female"
     },
-    "event": "ESL Challenger League Season 52",
+    "event": "IESF World Esports Championship 2026 CS2 - Women",
     "format": "bo3",
-    "timeUtc": 1796407200000,
+    "timeUtc": 1797498000000,
     "stars": 3,
     "live": false
   },
   {
-    "id": 664929,
+    "id": 664949,
     "team1": {
-      "name": "PRIVATE"
+      "name": "Team Brazil Women"
     },
     "team2": {
-      "name": "Acend"
+      "name": "Team Portugal Women"
     },
-    "event": "ESL Challenger League Season 52",
+    "event": "IESF World Esports Championship 2026 CS2 - Women",
     "format": "bo3",
-    "timeUtc": 1796407200000,
+    "timeUtc": 1797498000000,
     "stars": 3,
     "live": false
   },
   {
-    "id": 664930,
+    "id": 664950,
     "team1": {
-      "name": "33"
+      "name": "Team France Women"
     },
     "team2": {
-      "name": "Johnny Speeds"
+      "name": "Team Netherlands Female"
     },
-    "event": "ESL Challenger League Season 52",
+    "event": "IESF World Esports Championship 2026 CS2 - Women",
     "format": "bo3",
-    "timeUtc": 1796407200000,
+    "timeUtc": 1797508800000,
     "stars": 3,
     "live": false
   },
   {
-    "id": 664931,
+    "id": 664951,
     "team1": {
-      "name": "Nice Try"
+      "name": "Team Poland Female"
     },
     "team2": {
-      "name": "Inner Circle Academy"
+      "name": "Team Indonesia Women"
     },
-    "event": "ESL Challenger League Season 52",
+    "event": "IESF World Esports Championship 2026 CS2 - Women",
     "format": "bo3",
-    "timeUtc": 1796407200000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 664932,
-    "team1": {
-      "name": "Magic Esports"
-    },
-    "team2": {
-      "name": "PRIVATE"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796479200000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 664933,
-    "team1": {
-      "name": "Johnny Speeds"
-    },
-    "team2": {
-      "name": "Inner Circle Academy"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796479200000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 664934,
-    "team1": {
-      "name": "Magic Esports"
-    },
-    "team2": {
-      "name": "Inner Circle Academy"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796493600000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 664935,
-    "team1": {
-      "name": "PRIVATE"
-    },
-    "team2": {
-      "name": "Johnny Speeds"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796493600000,
+    "timeUtc": 1797508800000,
     "stars": 3,
     "live": false
   }
