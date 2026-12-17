@@ -1,5 +1,117 @@
 [
   {
+    "id": 664955,
+    "team1": {
+      "name": "Team Voca"
+    },
+    "team2": {
+      "name": "Overtake Sector"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796608800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664956,
+    "team1": {
+      "name": "Life's A Game"
+    },
+    "team2": {
+      "name": "Without a Roof"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796608800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664958,
+    "team1": {
+      "name": "Iowa Stormboar"
+    },
+    "team2": {
+      "name": "regain"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796608800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664959,
+    "team1": {
+      "name": "Marsborne"
+    },
+    "team2": {
+      "name": "Detonate"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796608800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664960,
+    "team1": {
+      "name": "Overtake Sector"
+    },
+    "team2": {
+      "name": "regain"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796695200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664961,
+    "team1": {
+      "name": "Without a Roof"
+    },
+    "team2": {
+      "name": "Marsborne"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796695200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664957,
+    "team1": {
+      "name": "Team Voca"
+    },
+    "team2": {
+      "name": "Life's A Game"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796781600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664962,
+    "team1": {
+      "name": "Overtake Sector"
+    },
+    "team2": {
+      "name": "Marsborne"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796781600000,
+    "stars": 3,
+    "live": false
+  },
+  {
     "id": 664947,
     "team1": {
       "name": "Team United States Female"
