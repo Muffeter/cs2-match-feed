@@ -1,19 +1,5 @@
 [
   {
-    "id": 664720,
-    "team1": {
-      "name": "Team Kazakhstan"
-    },
-    "team2": {
-      "name": "Team Argentina"
-    },
-    "event": "CS2 IESF World Esports Championship 2026",
-    "format": "bo3",
-    "timeUtc": 1797579900000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664722,
     "team1": {
       "name": "Team Iran"
@@ -66,6 +52,20 @@
     "event": "CS2 IESF World Esports Championship 2026 CS2 - Women",
     "format": "bo3",
     "timeUtc": 1797595200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664718,
+    "team1": {
+      "name": "Team Kazakhstan"
+    },
+    "team2": {
+      "name": "Team Mongolia"
+    },
+    "event": "CS2 IESF World Esports Championship 2026",
+    "format": "bo3",
+    "timeUtc": 1797649200000,
     "stars": 3,
     "live": false
   }
