@@ -1,19 +1,5 @@
 [
   {
-    "id": 664947,
-    "team1": {
-      "name": "Team United States Women"
-    },
-    "team2": {
-      "name": "Team Brazil Women"
-    },
-    "event": "CS2 IESF World Esports Championship 2026 - Women",
-    "format": "bo3",
-    "timeUtc": 1797598800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664953,
     "team1": {
       "name": "Team Netherlands Women"
