@@ -14,20 +14,6 @@
     "live": false
   },
   {
-    "id": 664721,
-    "team1": {
-      "name": "Team Mongolia"
-    },
-    "team2": {
-      "name": "Team Iraq"
-    },
-    "event": "CS2 IESF World Esports Championship 2026",
-    "format": "bo3",
-    "timeUtc": 1797579900000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664722,
     "team1": {
       "name": "Team Iran"
