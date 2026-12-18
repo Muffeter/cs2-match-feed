@@ -1,19 +1,5 @@
 [
   {
-    "id": 664953,
-    "team1": {
-      "name": "Team Netherlands Women"
-    },
-    "team2": {
-      "name": "Team Poland Women"
-    },
-    "event": "CS2 IESF World Esports Championship 2026 - Women",
-    "format": "bo3",
-    "timeUtc": 1797598800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664718,
     "team1": {
       "name": "Team Kazakhstan"
@@ -38,6 +24,34 @@
     "event": "CS2 IESF World Esports Championship 2026",
     "format": "bo3",
     "timeUtc": 1797649200000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664954,
+    "team1": {
+      "name": "Team United States Women"
+    },
+    "team2": {
+      "name": "Team Netherlands Women"
+    },
+    "event": "CS2 IESF World Esports Championship 2026 - Women",
+    "format": "bo3",
+    "timeUtc": 1797670800000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664952,
+    "team1": {
+      "name": "Team Brazil Women"
+    },
+    "team2": {
+      "name": "Team Poland Women"
+    },
+    "event": "CS2 IESF World Esports Championship 2026 - Women",
+    "format": "bo3",
+    "timeUtc": 1797681600000,
     "stars": 3,
     "live": false
   }
