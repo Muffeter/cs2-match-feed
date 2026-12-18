@@ -1,47 +1,5 @@
 [
   {
-    "id": 664955,
-    "team1": {
-      "name": "Team Voca"
-    },
-    "team2": {
-      "name": "Overtake Sector"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796608800000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 664956,
-    "team1": {
-      "name": "Life's A Game"
-    },
-    "team2": {
-      "name": "Without a Roof"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796608800000,
-    "stars": 3,
-    "live": false
-  },
-  {
-    "id": 664958,
-    "team1": {
-      "name": "Iowa Stormboar"
-    },
-    "team2": {
-      "name": "regain"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796608800000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664959,
     "team1": {
       "name": "Marsborne"
@@ -84,20 +42,6 @@
     "live": false
   },
   {
-    "id": 664957,
-    "team1": {
-      "name": "Team Voca"
-    },
-    "team2": {
-      "name": "Life's A Game"
-    },
-    "event": "ESL Challenger League Season 52",
-    "format": "bo3",
-    "timeUtc": 1796781600000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664962,
     "team1": {
       "name": "Overtake Sector"
@@ -108,6 +52,34 @@
     "event": "ESL Challenger League Season 52",
     "format": "bo3",
     "timeUtc": 1796781600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664963,
+    "team1": {
+      "name": "Team Voca"
+    },
+    "team2": {
+      "name": "Marsborne"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796868000000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664964,
+    "team1": {
+      "name": "Life's A Game"
+    },
+    "team2": {
+      "name": "Team Voca"
+    },
+    "event": "ESL Challenger League Season 52",
+    "format": "bo3",
+    "timeUtc": 1796954400000,
     "stars": 3,
     "live": false
   },
