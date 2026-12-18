@@ -2,7 +2,7 @@
   {
     "id": 664947,
     "team1": {
-      "name": "Team United States Female"
+      "name": "Team United States Women"
     },
     "team2": {
       "name": "Team Brazil Women"
@@ -16,10 +16,10 @@
   {
     "id": 664953,
     "team1": {
-      "name": "Team Netherlands Female"
+      "name": "Team Netherlands Women"
     },
     "team2": {
-      "name": "Team Poland Female"
+      "name": "Team Poland Women"
     },
     "event": "CS2 IESF World Esports Championship 2026 CS2 - Women",
     "format": "bo3",
