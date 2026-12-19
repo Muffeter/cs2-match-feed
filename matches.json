@@ -1,19 +1,5 @@
 [
   {
-    "id": 664717,
-    "team1": {
-      "name": "Team Mongolia"
-    },
-    "team2": {
-      "name": "Team Romania"
-    },
-    "event": "CS2 IESF World Esports Championship 2026",
-    "format": "bo3",
-    "timeUtc": 1797735600000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664716,
     "team1": {
       "name": "Team Kazakhstan"
