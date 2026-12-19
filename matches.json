@@ -1,19 +1,5 @@
 [
   {
-    "id": 664719,
-    "team1": {
-      "name": "Team Lithuania"
-    },
-    "team2": {
-      "name": "Team Romania"
-    },
-    "event": "CS2 IESF World Esports Championship 2026",
-    "format": "bo3",
-    "timeUtc": 1797660000000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664954,
     "team1": {
       "name": "Team United States Women"
@@ -38,6 +24,34 @@
     "event": "CS2 IESF World Esports Championship 2026 - Women",
     "format": "bo3",
     "timeUtc": 1797681600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664717,
+    "team1": {
+      "name": "Team Mongolia"
+    },
+    "team2": {
+      "name": "Team Romania"
+    },
+    "event": "CS2 IESF World Esports Championship 2026",
+    "format": "bo3",
+    "timeUtc": 1797735600000,
+    "stars": 3,
+    "live": false
+  },
+  {
+    "id": 664716,
+    "team1": {
+      "name": "Team Kazakhstan"
+    },
+    "team2": {
+      "name": "Team Lithuania"
+    },
+    "event": "CS2 IESF World Esports Championship 2026",
+    "format": "bo3",
+    "timeUtc": 1797746400000,
     "stars": 3,
     "live": false
   }
