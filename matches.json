@@ -1,19 +1,5 @@
 [
   {
-    "id": 664952,
-    "team1": {
-      "name": "Team Brazil Women"
-    },
-    "team2": {
-      "name": "Team Poland Women"
-    },
-    "event": "CS2 IESF World Esports Championship 2026 - Women",
-    "format": "bo3",
-    "timeUtc": 1797681600000,
-    "stars": 3,
-    "live": false
-  },
-  {
     "id": 664717,
     "team1": {
       "name": "Team Mongolia"
